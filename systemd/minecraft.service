@@ -1,0 +1,16 @@
+[Unit]
+Description=Minecraft server (Fabric, low RAM) @DIR@
+After=network-online.target
+
+[Service]
+ExecStart=@DIR@/start.sh
+# The server saves the world cleanly on SIGTERM
+KillSignal=SIGTERM
+TimeoutStopSec=90
+Restart=on-failure
+RestartSec=20
+MemoryMax=4G
+SuccessExitStatus=143
+
+[Install]
+WantedBy=default.target

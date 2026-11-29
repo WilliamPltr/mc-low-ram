@@ -1,0 +1,8 @@
+[Unit]
+Description=Minecraft world backup
+
+[Service]
+Type=oneshot
+Nice=10
+IOSchedulingClass=idle
+ExecStart=@DIR@/mc backup
