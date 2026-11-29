@@ -1,5 +1,12 @@
 # mc-low-ram
 
+[![ci](https://github.com/WilliamPltr/mc-low-ram/actions/workflows/ci.yml/badge.svg)](https://github.com/WilliamPltr/mc-low-ram/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Minecraft 26.3](https://img.shields.io/badge/Minecraft-26.3-62B47A)
+![Java 25+](https://img.shields.io/badge/Java-25%2B-orange)
+![Fabric](https://img.shields.io/badge/loader-Fabric-DBD0B4)
+![Idle RAM ~650 MB](https://img.shields.io/badge/idle%20RAM-~650%20MB-brightgreen)
+
 A small Minecraft: Java Edition server for a few friends that **idles at about 650 MB of RAM** instead of the
 usual 2 to 6 GB, while keeping **vanilla gameplay**.
 
